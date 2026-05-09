@@ -30,6 +30,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const audio = document.getElementById('bgMusic');
     const playBtn = document.getElementById('playBtn');
     const progress = document.getElementById('progress');
+    const entryOverlay = document.getElementById('entryOverlay');
+    const enterBtn = document.getElementById('enterBtn');
+
+    // Handle Entry and Autoplay
+    enterBtn.addEventListener('click', () => {
+        // Skip first 20 seconds
+        audio.currentTime = 20;
+        
+        // Play song
+        audio.play().then(() => {
+            playBtn.textContent = '⏸ Pause Mixtape';
+        }).catch(error => {
+            console.log("Autoplay blocked or error:", error);
+        });
+
+        // Hide overlay
+        entryOverlay.classList.add('fade-out');
+    });
 
     playBtn.addEventListener('click', () => {
         if (audio.paused) {
