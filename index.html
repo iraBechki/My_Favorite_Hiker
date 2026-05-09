@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Note For You</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="grain"></div>
+    
+    <main class="postcard-container">
+        <section class="postcard" id="mainPostcard">
+            <div class="postcard-front">
+                <div class="stamp-area">
+                    <div class="stamp">
+                        <img src="670938424_17877042231566122_6459455879548095269_n.jpg" alt="Boyfriend's Photo" id="profilePic">
+                    </div>
+                </div>
+                
+                <div class="postcard-content">
+                    <header>
+                        <h1 class="vintage-title">To My Favorite Hiker</h1>
+                        <p class="date" id="currentDate"></p>
+                    </header>
+                    
+                    <div class="message-area">
+                        <p class="handwritten">
+                            I know things have been a bit steep lately. Between your work and mine, it feels like we're climbing two different mountains. 
+                        </p>
+                        <p class="handwritten">
+                            But I wanted to send this little digital postcard to remind you that even when we aren't talking as much as we'd like...
+                        </p>
+                        <p class="handwritten highlight">
+                            You're still my favorite person to reach the summit with.
+                        </p>
+                    </div>
+                    
+                    <div class="divider"></div>
+                    
+                    <div class="footer-note">
+                        <p class="typewriter">Sending you strength for the trail today.</p>
+                        <button id="hugBtn" class="vintage-btn">Send a Virtual Hug</button>
+                    </div>
+
+                    <div class="music-section">
+                        <p class="mixtape-label">Track 01: For the Trail</p>
+                        <div class="custom-player">
+                            <button id="playBtn" class="player-btn">▶ Play Mixtape</button>
+                            <audio id="bgMusic" src="Lord Huron - Ends of the Earth (Official Music Video).mp3"></audio>
+                            <div class="progress-container">
+                                <div id="progress" class="progress-bar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="decorations">
+                    <span class="icon compass">🧭</span>
+                    <span class="icon mountain">🏔️</span>
+                    <span class="icon camera">📸</span>
+                </div>
+            </div>
+        </section>
+        
+        <div id="hugMessage" class="hidden">
+            <div class="hug-content">
+                <span class="heart">❤️</span>
+                <p>Hug received! Take a deep breath, you're doing great.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="vintage-footer">
+        <p>Made with love & patience</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
